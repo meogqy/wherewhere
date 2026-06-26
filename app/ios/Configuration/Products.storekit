@@ -1,0 +1,49 @@
+{
+  "identifier": "WWDEV001",
+  "nonRenewingSubscriptions": [],
+  "products": [],
+  "settings": {
+    "_failTransactionsEnabled": false
+  },
+  "subscriptionGroups": [
+    {
+      "id": "wherewhere_plus",
+      "name": "wherewhere Plus",
+      "subscriptions": [
+        {
+          "displayPrice": "4.99",
+          "internalID": "monthly001",
+          "localizations": [
+            {
+              "description": "5 friends, unlimited geofences",
+              "displayName": "wherewhere Monthly",
+              "locale": "en_US"
+            }
+          ],
+          "productID": "app.wherewhere.ios.monthly",
+          "recurringSubscriptionPeriod": "P1M",
+          "referenceName": "Monthly",
+          "subscriptionGroupID": "wherewhere_plus",
+          "type": "RecurringSubscription"
+        },
+        {
+          "displayPrice": "29.99",
+          "internalID": "yearly001",
+          "localizations": [
+            {
+              "description": "5 friends, unlimited geofences",
+              "displayName": "wherewhere Yearly",
+              "locale": "en_US"
+            }
+          ],
+          "productID": "app.wherewhere.ios.yearly",
+          "recurringSubscriptionPeriod": "P1Y",
+          "referenceName": "Yearly",
+          "subscriptionGroupID": "wherewhere_plus",
+          "type": "RecurringSubscription"
+        }
+      ]
+    }
+  ],
+  "version": { "major": 3, "minor": 0 }
+}

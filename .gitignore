@@ -1,0 +1,26 @@
+.env
+.env.local
+*.pem
+*.p8
+
+# Firebase (do not commit production keys — copy from Firebase Console)
+app/android/app/google-services.json
+app/ios/Runner/GoogleService-Info.plist
+**/firebase-service-account*.json
+
+# Go
+backend/bin/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+.DS_Store
+
+# iOS / Android (Flutter)
+app/**/build/
+app/ios/Pods/
+
+# Logs & reports
+*.log
+docs/reports/*.csv
